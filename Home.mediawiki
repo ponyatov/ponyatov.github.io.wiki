@@ -1,3 +1,5 @@
+* [https://ponyatov.github.io/DLR GNU DLR] 
+
 * [[About]]
 * [[no]] program project template does nothing (some hints can be user in any project)
 * [[NoDev]] language-powered guest-mode exokernel OS design
